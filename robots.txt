@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://parulmamclasses.pages.dev/sitemap.xml
